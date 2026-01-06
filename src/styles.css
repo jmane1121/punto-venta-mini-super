@@ -1,0 +1,566 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+section {
+  background: #fff;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  border-radius: 8px;
+}
+
+input, button {
+  padding: 8px;
+  margin: 5px;
+}
+
+button {
+  background: #0077ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fd1;
+}
+
+
+.dashboard {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  min-width: 180px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.card p {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0077ff;
+}
+
+
+/*sidebar*/
+.sidebar {
+  width: 260px;
+  background: #f1f5f9;
+  padding: 15px;
+  height: 100vh;
+}
+
+/*navbar*/
+.navbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.navbar button {
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.layout {
+  display: flex;
+}
+
+.contenido {
+  flex: 1;
+  padding: 20px;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 80px;
+  border-bottom: 1px solid #ddd;
+}
+
+/*modal*/
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+/* Tarjeta del modal */
+.modal-card {
+  background: white;
+  width: 420px;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+/* Título */
+.modal-title {
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* Inputs */
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Footer */
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================
+   CONTENEDOR GENERAL
+========================= */
+.container {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* =========================
+   CARD PRINCIPAL
+========================= */
+.card {
+  border-radius: 18px;
+  border: none;
+  background: #ffffff;
+}
+
+.card-body {
+  padding: 24px;
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+.products-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Filtros */
+.products-toolbar input,
+.products-toolbar select {
+  width: 190px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  transition: all 0.2s ease;
+}
+.products-toolbar select{
+  height: 35px;
+}
+.products-toolbar input:focus,
+.products-toolbar select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+  background: #ffffff;
+}
+
+
+
+/* =========================
+   TABLA
+========================= */
+.table {
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+
+.table thead th {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #6b7280;
+  border: none;
+  padding-bottom: 6px;
+}
+
+.table tbody tr {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.table tbody tr td {
+  border: none;
+  padding: 8px 12px;
+  vertical-align: middle;
+}
+
+/* Primera y última celda redondeadas */
+.table tbody tr td:first-child {
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.table tbody tr td:last-child {
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+/* Hover fila */
+.table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* =========================
+   BADGES DE STOCK
+========================= */
+.badge {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+/* =========================
+   BOTONES DE ACCIÓN
+========================= */
+/* Botón Editar */
+.btn-outline-primary {
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  background-color: transparent;
+  border-radius: 10px;
+  padding: 4px 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Botón Eliminar */
+.btn-outline-danger {
+  color: #dc2626;
+  border: 1px solid #dc2626;
+  background-color: transparent;
+  border-radius: 10px;
+  padding: 4px 8px;
+}
+
+/* ❌ SIN hover para eliminar */
+.btn-outline-danger:hover {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+/* =========================
+   MODAL
+========================= */
+.modal-content {
+  border-radius: 18px;
+  border: none;
+}
+
+.modal-header {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.modal-title {
+  font-weight: 600;
+}
+
+.modal-body input {
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.modal-body input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+  background: white;
+}
+
+.modal-footer {
+  border-top: none;
+}
+
+.modal-footer .btn {
+  border-radius: 12px;
+  padding: 8px 18px;
+}
+
+/* =========================
+   BACKDROP MÁS SUAVE
+========================= */
+.modal-backdrop {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+/* =========================
+   MODAL ELEGANTE
+========================= */
+
+/* Fondo oscuro con blur */
+.modal-backdrop {
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+/* Caja del modal */
+.modal-content {
+  background-color: #ffffff !important;
+  opacity: 1 !important;
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+  width: 450px;
+}
+/* Evita transparencia interna */
+.modal-header,
+.modal-body,
+.modal-footer {
+  background-color: #ffffff;
+}
+
+/* Animación */
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Header */
+.modal-header {
+  border-bottom: none;
+  padding: 18px 22px 8px;
+}
+
+.modal-title {
+  font-weight: 600;
+  font-size: 16px;
+  color: #111827;
+}
+
+/* Body */
+.modal-body {
+  padding: 16px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Inputs */
+.modal-body input {
+  border-radius: 14px;
+  padding: 10px 14px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+.modal-body input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  background: white;
+}
+
+/* Footer */
+.modal-footer {
+  border-top: none;
+  padding: 14px 22px 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* Botones */
+.modal-footer .btn {
+  border-radius: 14px;
+  padding: 8px 20px;
+  font-weight: 500;
+}
+
+.modal-footer .btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  border: none;
+  box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+.modal-footer .btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.modal-footer .btn-secondary {
+  background: #fb3939;
+  border: none;
+  color: #ffffff;
+}
+
+/* Botón cerrar */
+.btn-close {
+  filter: opacity(0.6);
+}
+
+.btn-close:hover {
+  filter: opacity(1);
+}
+
+/* =========================
+   BOTÓN NUEVO PROVEEDOR
+========================= */
+
+.btn-add-provider {
+  white-space: nowrap;
+  padding: 10px 24px;
+  border-radius: 14px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  border: none;
+  color: white;
+  box-shadow: 0 8px 18px rgba(34, 197, 94, 0.35);
+  transition: all 0.2s ease;
+}
+
+.btn-add-provider:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(34, 197, 94, 0.45);
+}
+
+
+/* Estado deshabilitado */
+.btn-add-provider:disabled {
+  background: #d1d5db;
+  color: #6b7280;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Inputs más elegantes */
+input.form-control {
+  border-radius: 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+input.form-control:focus {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+  background: white;
+}
+
+/* =========================
+   TOOLBAR PROVEEDORES
+========================= */
+
+.providers-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.providers-inputs {
+  display: flex;
+  gap: 14px;
+  flex-grow: 1;
+}
+
+.providers-inputs input {
+  max-width: 260px;
+  border-radius: 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+/* =========================
+   BOTONES DE ACCIONES
+========================= */
+
+.btn-action-edit {
+  border: 1px solid #2563eb;
+  color: #2563eb;
+  background: transparent;
+  border-radius: 10px;
+  padding: 4px 8px;
+}
+
+.btn-action-edit:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-action-delete {
+  border: 1px solid #dc2626;
+  color: #dc2626;
+  background: transparent;
+  border-radius: 10px;
+  padding: 4px 8px;
+}
+
+/* SIN hover en eliminar */
+.btn-action-delete:hover {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+/*boton ventas*/
+.cont-ventas-btn{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.btn-add-venta {
+  white-space: nowrap;
+  padding: 10px 24px;
+  border-radius: 14px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #367ae9, #1655a3);
+  border: none;
+  color: white;
+  box-shadow: 0 8px 18px rgba(34, 99, 197, 0.35);
+}
